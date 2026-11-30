@@ -71,6 +71,8 @@ bash scripts/setup-bridge.sh
     └── NotebookLM 설정…
 ```
 
+> Zotero 7에서는 업로드 메뉴 두 개만 우클릭 메뉴에 바로 표시됩니다 (서브메뉴 없음).
+
 진행 상황은 Zotero 오른쪽 아래에 표시되고, 끝나면 논문 옆에 🔵 파란 점이 생깁니다.
 
 ---

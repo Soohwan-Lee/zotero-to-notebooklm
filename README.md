@@ -71,6 +71,8 @@ Right-click paper(s)
     └── NotebookLM Settings…
 ```
 
+> On Zotero 7 the two upload items appear directly in the right-click menu (no submenu).
+
 Progress appears in the bottom-right of Zotero. When it's done, the paper shows a 🔵 blue dot.
 
 ---

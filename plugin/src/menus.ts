@@ -84,6 +84,9 @@ export function addLegacyContextMenu(win: Window): Element[] {
     logger.warn("zotero-itemmenu not found; legacy context menu skipped.");
     return [];
   }
+  if (doc.getElementById("nlm-upload-only")) {
+    return [];
+  }
 
   const make = (id: string, l10nID: string, onCommand: () => void): Element => {
     const el = doc.createElementNS(XUL_NS, "menuitem");
