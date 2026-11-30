@@ -1,0 +1,95 @@
+.nlm-groupbox {
+  margin-bottom: 12px;
+  padding: 8px 10px;
+}
+
+.nlm-row {
+  gap: 8px;
+  margin-bottom: 8px;
+  align-items: center;
+}
+
+.nlm-actions-row {
+  flex-wrap: wrap;
+}
+
+.nlm-status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.nlm-status-connected {
+  background-color: rgba(46, 168, 229, 0.16);
+  color: #0b6fa4;
+  border: 1px solid rgba(46, 168, 229, 0.45);
+}
+
+.nlm-status-disconnected {
+  background-color: rgba(153, 153, 153, 0.16);
+  color: #555555;
+  border: 1px solid rgba(153, 153, 153, 0.35);
+}
+
+.nlm-status-busy {
+  background-color: rgba(255, 140, 25, 0.16);
+  color: #9e4f00;
+  border: 1px solid rgba(255, 140, 25, 0.45);
+}
+
+.nlm-status-error {
+  background-color: rgba(255, 102, 102, 0.16);
+  color: #a41919;
+  border: 1px solid rgba(255, 102, 102, 0.45);
+}
+
+.nlm-input-short {
+  min-width: 150px;
+  padding: 4px 8px;
+}
+
+.nlm-input-flex {
+  flex: 1;
+  min-width: 220px;
+  padding: 4px 8px;
+}
+
+.nlm-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.nlm-hint {
+  margin: 4px 0 0;
+  font-size: 11.5px;
+  opacity: 0.78;
+}
+
+.nlm-error-text {
+  color: #c62828;
+  opacity: 1;
+}
+
+.nlm-tag-preview {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  font-size: 12px;
+}
+
+.nlm-tag-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid #2ea8e5;
+  background-color: #2ea8e5;
+}

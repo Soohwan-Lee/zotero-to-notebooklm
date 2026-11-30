@@ -74,7 +74,9 @@ declare global {
   interface ZoteroMenuContext {
     menuElem?: Element;
     setVisible(visible: boolean): void;
-    setDisabled(disabled: boolean): void;
+    setEnabled(enabled: boolean): void;
+    setL10nArgs?(l10nArgs: string): void;
+    setIcon?(icon: string, darkIcon?: string): void;
   }
 
   interface ZoteroPane {

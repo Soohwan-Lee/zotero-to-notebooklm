@@ -1,0 +1,189 @@
+<linkset>
+  <html:link rel="localization" href="zotero-to-notebooklm.ftl" />
+</linkset>
+
+<vbox id="zotero-notebooklm-prefs-root" onload="Zotero_NotebookLM_Preferences.init()">
+  <!-- 1. Account & Connection -->
+  <groupbox class="nlm-groupbox">
+    <label>
+      <html:h2 data-l10n-id="zotero-notebooklm-prefs-account-heading" />
+    </label>
+    <hbox align="center" class="nlm-row">
+      <html:span
+        id="nlm-accountStatus"
+        class="nlm-status-badge nlm-status-disconnected"
+      >Checking...</html:span>
+    </hbox>
+    <hbox align="center" class="nlm-row nlm-actions-row">
+      <label control="nlm-loginBrowser" data-l10n-id="zotero-notebooklm-prefs-login-browser" />
+      <menulist id="nlm-loginBrowser" native="true" value="chromium">
+        <menupopup>
+          <menuitem value="chromium" label="Playwright Chromium (Default)" />
+          <menuitem value="chrome" label="Google Chrome" />
+          <menuitem value="msedge" label="Microsoft Edge" />
+        </menupopup>
+      </menulist>
+      <button
+        id="nlm-connectButton"
+        data-l10n-id="zotero-notebooklm-prefs-connect-button"
+      />
+      <button
+        id="nlm-verifyButton"
+        data-l10n-id="zotero-notebooklm-prefs-verify-button"
+      />
+      <button
+        id="nlm-disconnectButton"
+        data-l10n-id="zotero-notebooklm-prefs-disconnect-button"
+      />
+    </hbox>
+    <html:p class="nlm-hint" data-l10n-id="zotero-notebooklm-prefs-account-hint" />
+  </groupbox>
+
+  <!-- 2. Notebook & Upload -->
+  <groupbox class="nlm-groupbox">
+    <label>
+      <html:h2 data-l10n-id="zotero-notebooklm-prefs-notebook-heading" />
+    </label>
+    <hbox align="center" class="nlm-row">
+      <label control="nlm-notebookMode" data-l10n-id="zotero-notebooklm-prefs-notebook-mode" />
+      <menulist id="nlm-notebookMode" native="true">
+        <menupopup>
+          <menuitem value="per-paper" data-l10n-id="zotero-notebooklm-prefs-mode-per-paper" />
+          <menuitem value="single" data-l10n-id="zotero-notebooklm-prefs-mode-single" />
+        </menupopup>
+      </menulist>
+    </hbox>
+    <hbox align="center" class="nlm-row">
+      <label control="nlm-defaultNotebook" data-l10n-id="zotero-notebooklm-prefs-target-notebook" />
+      <menulist id="nlm-defaultNotebook" native="true" flex="1">
+        <menupopup>
+          <menuitem value="" label="-- Select Notebook --" />
+        </menupopup>
+      </menulist>
+      <button
+        id="nlm-refreshNotebooksButton"
+        data-l10n-id="zotero-notebooklm-prefs-refresh-notebooks"
+      />
+    </hbox>
+    <checkbox
+      id="nlm-attachNotebookLink"
+      native="true"
+      data-l10n-id="zotero-notebooklm-prefs-attach-link"
+    />
+    <checkbox
+      id="nlm-openInBrowser"
+      native="true"
+      data-l10n-id="zotero-notebooklm-prefs-open-browser"
+    />
+  </groupbox>
+
+  <!-- 3. Podcast (Audio Overview) -->
+  <groupbox class="nlm-groupbox">
+    <label>
+      <html:h2 data-l10n-id="zotero-notebooklm-prefs-podcast-heading" />
+    </label>
+    <hbox align="center" class="nlm-row">
+      <label control="nlm-podcastLanguage" data-l10n-id="zotero-notebooklm-prefs-podcast-language" />
+      <menulist id="nlm-podcastLanguage" native="true">
+        <menupopup>
+          <menuitem value="ko" label="한국어 (ko)" />
+          <menuitem value="en" label="English (en)" />
+          <menuitem value="ja" label="日本語 (ja)" />
+          <menuitem value="zh_Hans" label="中文 简体 (zh_Hans)" />
+          <menuitem value="es" label="Español (es)" />
+          <menuitem value="fr" label="Français (fr)" />
+          <menuitem value="de" label="Deutsch (de)" />
+        </menupopup>
+      </menulist>
+      <label control="nlm-podcastLength" data-l10n-id="zotero-notebooklm-prefs-podcast-length" />
+      <menulist id="nlm-podcastLength" native="true">
+        <menupopup>
+          <menuitem value="long" data-l10n-id="zotero-notebooklm-prefs-length-long" />
+          <menuitem value="default" data-l10n-id="zotero-notebooklm-prefs-length-default" />
+          <menuitem value="short" data-l10n-id="zotero-notebooklm-prefs-length-short" />
+        </menupopup>
+      </menulist>
+      <label control="nlm-podcastFormat" data-l10n-id="zotero-notebooklm-prefs-podcast-format" />
+      <menulist id="nlm-podcastFormat" native="true">
+        <menupopup>
+          <menuitem value="deep-dive" data-l10n-id="zotero-notebooklm-prefs-format-deep-dive" />
+          <menuitem value="brief" data-l10n-id="zotero-notebooklm-prefs-format-brief" />
+          <menuitem value="critique" data-l10n-id="zotero-notebooklm-prefs-format-critique" />
+          <menuitem value="debate" data-l10n-id="zotero-notebooklm-prefs-format-debate" />
+        </menupopup>
+      </menulist>
+    </hbox>
+    <vbox class="nlm-row">
+      <label
+        control="nlm-podcastInstructions"
+        data-l10n-id="zotero-notebooklm-prefs-podcast-instructions"
+      />
+      <html:textarea
+        id="nlm-podcastInstructions"
+        class="nlm-textarea"
+        rows="3"
+      />
+    </vbox>
+    <checkbox
+      id="nlm-waitAndAttachAudio"
+      native="true"
+      data-l10n-id="zotero-notebooklm-prefs-wait-audio"
+    />
+  </groupbox>
+
+  <!-- 4. Tag & Blue Circle Indicator -->
+  <groupbox class="nlm-groupbox">
+    <label>
+      <html:h2 data-l10n-id="zotero-notebooklm-prefs-tag-heading" />
+    </label>
+    <hbox align="center" class="nlm-row">
+      <label control="nlm-tagName" data-l10n-id="zotero-notebooklm-prefs-tag-name" />
+      <html:input id="nlm-tagName" type="text" class="nlm-input-short" />
+      <label control="nlm-tagColor" data-l10n-id="zotero-notebooklm-prefs-tag-color" />
+      <menulist id="nlm-tagColor" native="true">
+        <menupopup>
+          <menuitem value="#2EA8E5" label="Blue (#2EA8E5)" />
+          <menuitem value="#576DD9" label="Indigo (#576DD9)" />
+          <menuitem value="#009980" label="Teal (#009980)" />
+          <menuitem value="#5FB236" label="Green (#5FB236)" />
+          <menuitem value="#A28AE5" label="Purple (#A28AE5)" />
+          <menuitem value="#FF6666" label="Red (#FF6666)" />
+          <menuitem value="#FF8C19" label="Orange (#FF8C19)" />
+          <menuitem value="#A6507B" label="Berry (#A6507B)" />
+          <menuitem value="#999999" label="Gray (#999999)" />
+        </menupopup>
+      </menulist>
+      <html:span class="nlm-tag-preview">
+        <html:span id="nlm-tagPreviewDot" class="nlm-tag-dot" />
+        <html:span id="nlm-tagPreviewName">NotebookLM</html:span>
+      </html:span>
+    </hbox>
+    <checkbox
+      id="nlm-tagColorEnabled"
+      native="true"
+      data-l10n-id="zotero-notebooklm-prefs-tag-color-enabled"
+    />
+    <html:p class="nlm-hint" data-l10n-id="zotero-notebooklm-prefs-tag-hint" />
+  </groupbox>
+
+  <!-- 5. Companion Bridge (Advanced) -->
+  <groupbox class="nlm-groupbox">
+    <label>
+      <html:h2 data-l10n-id="zotero-notebooklm-prefs-bridge-heading" />
+    </label>
+    <hbox align="center" class="nlm-row">
+      <label control="nlm-bridgePath" data-l10n-id="zotero-notebooklm-prefs-bridge-path" />
+      <html:input
+        id="nlm-bridgePath"
+        type="text"
+        class="nlm-input-flex"
+        placeholder="Auto-detected (~/.local/bin/zotero-notebooklm-bridge)"
+      />
+      <button
+        id="nlm-testBridgeButton"
+        data-l10n-id="zotero-notebooklm-prefs-test-bridge"
+      />
+    </hbox>
+    <html:p id="nlm-bridgeStatus" class="nlm-hint" />
+  </groupbox>
+</vbox>

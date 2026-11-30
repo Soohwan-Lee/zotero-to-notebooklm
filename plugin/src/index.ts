@@ -1,2 +1,7 @@
-export { checkBridgeHealth, loginNotebookLM, logoutNotebookLM } from "./bridge";
-export { runUploadWorkflow, openLinkedNotebook } from "./workflow";
+import { ZoteroNotebookLMAddon } from "./addon";
+
+if (typeof Zotero !== "undefined") {
+  Zotero.NotebookLMBridge = new ZoteroNotebookLMAddon();
+}
+
+export { ZoteroNotebookLMAddon };

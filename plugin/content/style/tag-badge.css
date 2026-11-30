@@ -1,0 +1,8 @@
+/* Non-destructive circle indicator helper; Zotero 7-10 natively draws tag-circle.svg for colored tags */
+.zotero-nlm-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #2ea8e5;
+}
