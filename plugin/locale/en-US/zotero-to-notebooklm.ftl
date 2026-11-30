@@ -1,6 +1,6 @@
 zotero-notebooklm-menu-root = NotebookLM
-zotero-notebooklm-menu-upload-podcast = Upload & Generate Korean Long Podcast
-zotero-notebooklm-menu-upload-only = Upload PDF to NotebookLM
+zotero-notebooklm-menu-upload-podcast = Upload + Generate Korean Podcast
+zotero-notebooklm-menu-upload-only = Upload to NotebookLM
 zotero-notebooklm-menu-open-notebook = Open Linked Notebook in Browser
 zotero-notebooklm-menu-settings = NotebookLM Settings…
 

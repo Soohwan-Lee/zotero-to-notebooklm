@@ -5,7 +5,7 @@ import {
   logoutNotebookLM,
 } from "./bridge";
 import { logger } from "./logger";
-import { registerContextMenus, unregisterContextMenus } from "./menus";
+import { addLegacyContextMenu, registerContextMenus, unregisterContextMenus } from "./menus";
 import { openLinkedNotebook, runUploadWorkflow } from "./workflow";
 
 const FTL_FILE = "zotero-to-notebooklm.ftl";
@@ -20,6 +20,7 @@ export class ZoteroNotebookLMAddon {
   private pluginID = "";
   private rootURI = "";
   private paneID: string | undefined;
+  private useLegacyMenu = false;
   private managedWindowElements = new Map<Window, Set<Element>>();
 
   async startup(ctx: StartupContext): Promise<void> {
@@ -41,7 +42,7 @@ export class ZoteroNotebookLMAddon {
       logger.error("Failed to register NotebookLM preference pane", err);
     }
 
-    registerContextMenus(ctx.pluginID, () => this.openPreferences());
+    this.useLegacyMenu = !registerContextMenus(ctx.pluginID, () => this.openPreferences());
 
     for (const win of Zotero.getMainWindows()) {
       this.onMainWindowLoad(win);
@@ -58,16 +59,9 @@ export class ZoteroNotebookLMAddon {
         this.trackWindowElement(win, l10nLink);
       }
 
-      if (this.rootURI) {
-        const doc = win.document;
-        const styleId = "zotero-to-notebooklm-tag-badge-css";
-        if (!doc.getElementById(styleId)) {
-          const link = doc.createElementNS("http://www.w3.org/1999/xhtml", "link");
-          link.setAttribute("id", styleId);
-          link.setAttribute("rel", "stylesheet");
-          link.setAttribute("href", `${this.rootURI}content/style/tag-badge.css`);
-          doc.documentElement.appendChild(link);
-          this.trackWindowElement(win, link);
+      if (this.useLegacyMenu) {
+        for (const el of addLegacyContextMenu(win)) {
+          this.trackWindowElement(win, el);
         }
       }
     } catch (err) {
