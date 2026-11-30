@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  bridge:
+    name: Python Companion Bridge
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: bridge
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --dev
+
+      - name: Run pytest
+        run: uv run pytest -v
+
+      - name: Smoke test CLI health
+        run: |
+          uv run zotero-notebooklm-bridge --version
+          uv run zotero-notebooklm-bridge health
+
+  plugin:
+    name: Zotero Plugin (.xpi)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: plugin
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: plugin/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Build .xpi package
+        run: npm run build
+
+      - name: Verify .xpi archive layout
+        working-directory: .
+        run: |
+          test -f dist/zotero-to-notebooklm.xpi
+          unzip -l dist/zotero-to-notebooklm.xpi
+          unzip -p dist/zotero-to-notebooklm.xpi manifest.json | python3 -m json.tool
+
+      - name: Upload XPI artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: zotero-to-notebooklm-xpi
+          path: dist/zotero-to-notebooklm.xpi
