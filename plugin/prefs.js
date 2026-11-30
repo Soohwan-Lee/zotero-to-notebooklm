@@ -1,0 +1,13 @@
+pref("extensions.zotero-to-notebooklm.bridgePath", "");
+pref("extensions.zotero-to-notebooklm.notebookMode", "per-paper");
+pref("extensions.zotero-to-notebooklm.defaultNotebookId", "");
+pref("extensions.zotero-to-notebooklm.podcastLanguage", "ko");
+pref("extensions.zotero-to-notebooklm.podcastLength", "long");
+pref("extensions.zotero-to-notebooklm.podcastFormat", "deep-dive");
+pref("extensions.zotero-to-notebooklm.podcastInstructions", "이 논문의 핵심 문제의식, 연구 방법론, 주요 실험 결과, 한계점과 시사점을 청취자가 깊이 이해할 수 있도록 한국어로 자세히 토론해 주세요.");
+pref("extensions.zotero-to-notebooklm.waitAndAttachAudio", false);
+pref("extensions.zotero-to-notebooklm.tagName", "NotebookLM");
+pref("extensions.zotero-to-notebooklm.tagColor", "#2EA8E5");
+pref("extensions.zotero-to-notebooklm.tagColorEnabled", true);
+pref("extensions.zotero-to-notebooklm.attachNotebookLink", true);
+pref("extensions.zotero-to-notebooklm.openInBrowser", false);
