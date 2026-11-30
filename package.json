@@ -1,0 +1,15 @@
+{
+  "name": "zotero-to-notebooklm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-click Zotero 7-10 plugin to upload paper PDFs to Google NotebookLM, generate Korean Long Audio Overviews, and apply blue status tags.",
+  "license": "MIT",
+  "scripts": {
+    "build": "npm --prefix plugin run build",
+    "typecheck": "npm --prefix plugin run typecheck",
+    "test:plugin": "npm --prefix plugin test",
+    "test:bridge": "cd bridge && uv run pytest -v",
+    "test": "npm run test:bridge && npm run test:plugin",
+    "setup:bridge": "bash scripts/setup-bridge.sh"
+  }
+}

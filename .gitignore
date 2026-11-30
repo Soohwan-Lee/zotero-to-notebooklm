@@ -1,0 +1,21 @@
+# Node / Plugin build outputs
+node_modules/
+plugin/node_modules/
+plugin/build/
+dist/
+*.xpi
+
+# Python / uv virtual environments & caches
+.venv/
+bridge/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Auth & OS artifacts
+storage_state.json
+.env
+*.log
+.DS_Store
