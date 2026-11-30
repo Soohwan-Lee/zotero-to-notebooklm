@@ -18,24 +18,24 @@
 
 ---
 
-## ✨ 기능
+## 기능
 
 | | |
 | --- | --- |
-| 🖱️ **딸깍 업로드** | 우클릭 → **NotebookLM에 업로드**. `제목 (저자, 연도)` 이름의 노트북이 만들어지고 PDF가 올라갑니다. |
-| 🔵 **파란색 완료 태그** | 업로드된 논문에 `NotebookLM` 태그가 Zotero 파란색(`#2EA8E5`)으로 붙어서, 목록에서 파란 점으로 바로 구분됩니다. |
-| 🔗 **노트북 링크** | 논문 아래에 `NotebookLM: …` 링크가 첨부되어 언제든 노트북으로 이동할 수 있습니다. |
-| 🎧 **팟캐스트 (선택)** | **NotebookLM ▸ 업로드 + 한국어 팟캐스트 생성**을 누르면 오디오 개요까지 생성합니다 (언어·길이·형식 설정 가능). |
-| 📚 **여러 편 한 번에** | 논문 여러 개를 선택하면 차례로 업로드하며 진행 상황을 보여줍니다. |
+| **원클릭 업로드** | 우클릭 → **NotebookLM에 업로드**. `제목 (저자, 연도)` 이름의 노트북이 만들어지고 PDF가 올라갑니다. |
+| **파란색 완료 태그** | 업로드된 논문에 `NotebookLM` 태그가 Zotero 파란색(`#2EA8E5`)으로 붙어서, 목록에서 파란 점으로 바로 구분됩니다. |
+| **노트북 링크** | 논문 아래에 `NotebookLM: …` 링크가 첨부되어 언제든 노트북으로 이동할 수 있습니다. |
+| **팟캐스트 (선택)** | **NotebookLM ▸ 업로드 + 한국어 팟캐스트 생성**을 누르면 오디오 개요까지 생성합니다 (언어·길이·형식 설정 가능). |
+| **여러 편 한 번에** | 논문 여러 개를 선택하면 차례로 업로드하며 진행 상황을 보여줍니다. |
 
 ---
 
-## 🚀 시작하기 (최초 1회, 약 5분)
+## 시작하기 (최초 1회, 약 5분)
 
 ### 1단계 — Zotero 플러그인 설치
 
 1. [최신 릴리스](https://github.com/Soohwan-Lee/zotero-to-notebooklm/releases/latest)에서 **`zotero-to-notebooklm.xpi`** 를 내려받습니다.
-2. Zotero에서 **도구 → 플러그인** → 톱니바퀴 ⚙️ → **파일에서 플러그인 설치…** → `.xpi` 선택.
+2. Zotero에서 **도구 → 플러그인** → 톱니바퀴 → **파일에서 플러그인 설치…** → `.xpi` 선택.
 
 ### 2단계 — 도우미 프로그램(브릿지) 설치
 
@@ -55,16 +55,16 @@ bash scripts/setup-bridge.sh
 2. NotebookLM 브라우저 창이 열리면 **평소처럼 Google 계정으로 로그인**합니다.
 3. NotebookLM 화면이 다 뜨면 창이 자동으로 닫힙니다. 끝! 상태가 *연결됨* 으로 바뀝니다.
 
-> 🔒 플러그인은 비밀번호를 절대 보지 않습니다. 로그인 세션(쿠키)만 내 컴퓨터 `~/.notebooklm/` 에 저장되며, **연결 해제** 버튼으로 언제든 지울 수 있습니다.
+> 플러그인은 비밀번호를 절대 보지 않습니다. 로그인 세션(쿠키)만 내 컴퓨터 `~/.notebooklm/` 에 저장되며, **연결 해제** 버튼으로 언제든 지울 수 있습니다.
 > 터미널에서 `zotero-notebooklm-bridge login` 으로 로그인해도 됩니다.
 
 ---
 
-## 🖱️ 사용법
+## 사용법
 
 ```text
 논문 우클릭
-├── NotebookLM에 업로드                 ← 딸깍
+├── NotebookLM에 업로드                 ← 한 번 클릭
 └── NotebookLM ▸
     ├── 업로드 + 한국어 팟캐스트 생성
     ├── 연결된 노트북 브라우저에서 열기
@@ -73,11 +73,11 @@ bash scripts/setup-bridge.sh
 
 > Zotero 7에서는 업로드 메뉴 두 개만 우클릭 메뉴에 바로 표시됩니다 (서브메뉴 없음).
 
-진행 상황은 Zotero 오른쪽 아래에 표시되고, 끝나면 논문 옆에 🔵 파란 점이 생깁니다.
+진행 상황은 Zotero 오른쪽 아래에 표시되고, 끝나면 논문 옆에 파란 점이 생깁니다.
 
 ---
 
-## ⚙️ 설정
+## 설정
 
 모두 **Zotero 설정 → NotebookLM** 에 있고, 기본값 그대로 써도 됩니다.
 
@@ -92,16 +92,16 @@ bash scripts/setup-bridge.sh
 
 ---
 
-## 🛠️ 문제 해결
+## 문제 해결
 
 <details>
-<summary><b>"zotero-notebooklm-bridge executable was not found"</b></summary>
+<summary><b>zotero-notebooklm-bridge executable was not found</b></summary>
 
 `bash scripts/setup-bridge.sh` 를 다시 실행하거나, `which zotero-notebooklm-bridge` 결과를 **설정 → NotebookLM → 브릿지 경로** 에 붙여 넣으세요.
 </details>
 
 <details>
-<summary><b>"로그인 필요" / 세션 만료</b></summary>
+<summary><b>로그인 필요" / 세션 만료</b></summary>
 
 설정 → NotebookLM → **계정 연결** 을 다시 누르세요. 기본 브라우저가 잘 안 되면 브라우저 목록에서 **Google Chrome** 을 고른 뒤 연결하세요.
 </details>
@@ -113,14 +113,14 @@ Zotero는 라이브러리당 색상 태그 개수에 제한이 있습니다. 한
 </details>
 
 <details>
-<summary><b>"PDF를 찾을 수 없음"</b></summary>
+<summary><b>PDF를 찾을 수 없음</b></summary>
 
 논문에 PDF 파일이 로컬로 저장되어 있어야 합니다(링크만 있으면 안 됨). 먼저 Zotero의 **사용 가능한 PDF 찾기** 를 실행하세요.
 </details>
 
 ---
 
-## 🧑‍💻 개발
+## 개발
 
 ```bash
 npm --prefix plugin install
@@ -135,6 +135,6 @@ npm run build       # → dist/zotero-to-notebooklm.xpi
 
 ## 고지
 
-Google이 NotebookLM 공개 API를 제공하지 않아 비공식 라이브러리 [`notebooklm-py`](https://github.com/teng-lin/notebooklm-py)를 사용합니다. Google 측 변경으로 일시적으로 동작하지 않을 수 있습니다. 이 프로젝트는 Google 및 Zotero와 무관하며, Zotero와 NotebookLM은 각 소유자의 상표입니다.
+Google이 NotebookLM 공개 API를 제공하지 않아 비공식 라이브러리 [`notebooklm-py`](https://github.com/teng-lin/notebooklm-py)를 사용합니다. Google 측 변경으로 일시적으로 동작하지 않을 수 있습니다. 이 프로젝트는 Google 및 Zotero와 무관하며, Zotero와 NotebookLM의 이름과 로고는 각 소유자의 상표이며, 이 플러그인이 연결하는 서비스를 표시하기 위해서만 사용합니다.
 
 MIT © 2026 Soohwan Lee

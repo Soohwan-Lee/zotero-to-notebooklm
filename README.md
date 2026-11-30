@@ -18,24 +18,24 @@
 
 ---
 
-## ✨ What it does
+## What it does
 
 | | |
 | --- | --- |
-| 🖱️ **One-click upload** | Right-click → **Upload to NotebookLM**. A notebook named `Title (Author, Year)` is created and the PDF is uploaded. |
-| 🔵 **Blue "uploaded" tag** | The paper gets a `NotebookLM` tag colored Zotero blue (`#2EA8E5`), so a blue dot shows next to every paper you've sent. |
-| 🔗 **Notebook link** | A clickable `NotebookLM: …` link is attached under the paper so you can jump back to the notebook. |
-| 🎧 **Optional podcast** | **NotebookLM ▸ Upload + Generate Korean Podcast** also starts an Audio Overview (language, length and style are configurable). |
-| 📚 **Batch** | Select several papers at once — each is uploaded in turn with live progress. |
+| **One-click upload** | Right-click → **Upload to NotebookLM**. A notebook named `Title (Author, Year)` is created and the PDF is uploaded. |
+| **Blue "uploaded" tag** | The paper gets a `NotebookLM` tag colored Zotero blue (`#2EA8E5`), so a blue dot shows next to every paper you've sent. |
+| **Notebook link** | A clickable `NotebookLM: …` link is attached under the paper so you can jump back to the notebook. |
+| **Optional podcast** | **NotebookLM ▸ Upload + Generate Korean Podcast** also starts an Audio Overview (language, length and style are configurable). |
+| **Batch** | Select several papers at once — each is uploaded in turn with live progress. |
 
 ---
 
-## 🚀 Get started (5 minutes, once)
+## Get started (5 minutes, once)
 
 ### Step 1 — Install the Zotero plugin
 
 1. Download **`zotero-to-notebooklm.xpi`** from the [latest release](https://github.com/Soohwan-Lee/zotero-to-notebooklm/releases/latest).
-2. In Zotero: **Tools → Plugins** → gear icon ⚙️ → **Install Plugin From File…** → pick the `.xpi`.
+2. In Zotero: **Tools → Plugins** → gear icon → **Install Plugin From File…** → pick the `.xpi`.
 
 ### Step 2 — Install the helper (bridge)
 
@@ -55,12 +55,12 @@ It installs `zotero-notebooklm-bridge` to `~/.local/bin` and the browser used fo
 2. A browser window opens on NotebookLM. **Sign in with your Google account as usual.**
 3. When NotebookLM finishes loading, the window closes by itself. Done — the status shows *Connected*.
 
-> 🔒 Your password is never seen by the plugin. Only the browser session cookie is stored locally in `~/.notebooklm/`. Use **Disconnect** to remove it.
+> Your password is never seen by the plugin. Only the browser session cookie is stored locally in `~/.notebooklm/`. Use **Disconnect** to remove it.
 > Sign-in from a terminal works too: `zotero-notebooklm-bridge login`.
 
 ---
 
-## 🖱️ Daily use
+## Daily use
 
 ```text
 Right-click paper(s)
@@ -73,11 +73,11 @@ Right-click paper(s)
 
 > On Zotero 7 the two upload items appear directly in the right-click menu (no submenu).
 
-Progress appears in the bottom-right of Zotero. When it's done, the paper shows a 🔵 blue dot.
+Progress appears in the bottom-right of Zotero. When it's done, the paper shows a blue dot.
 
 ---
 
-## ⚙️ Settings
+## Settings
 
 Everything is under **Zotero Settings → NotebookLM**. The defaults work out of the box.
 
@@ -92,16 +92,16 @@ Everything is under **Zotero Settings → NotebookLM**. The defaults work out of
 
 ---
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 <details>
-<summary><b>“zotero-notebooklm-bridge executable was not found”</b></summary>
+<summary><b>zotero-notebooklm-bridge executable was not found</b></summary>
 
 Run `bash scripts/setup-bridge.sh` again, or paste the output of `which zotero-notebooklm-bridge` into **Settings → NotebookLM → Bridge path**.
 </details>
 
 <details>
-<summary><b>“Sign in required” / session expired</b></summary>
+<summary><b>Sign in required” / session expired</b></summary>
 
 Settings → NotebookLM → **Connect Account** again. If the bundled browser misbehaves, pick **Google Chrome** in the browser dropdown first.
 </details>
@@ -113,14 +113,14 @@ Zotero allows a limited number of colored tags per library. If the limit is reac
 </details>
 
 <details>
-<summary><b>“No PDF found”</b></summary>
+<summary><b>No PDF found</b></summary>
 
 The paper needs a PDF stored locally (not just a link). Use Zotero's **Find Available PDF** first.
 </details>
 
 ---
 
-## 🧑‍💻 Development
+## Development
 
 ```bash
 npm --prefix plugin install
@@ -142,6 +142,6 @@ Releases: push a `v*` tag and CI attaches the built `.xpi` to a GitHub Release. 
 
 ## Disclaimer
 
-Uses the unofficial [`notebooklm-py`](https://github.com/teng-lin/notebooklm-py) library because Google offers no public NotebookLM API; changes on Google's side may break uploads temporarily. Not affiliated with or endorsed by Google or the Zotero project — Zotero and NotebookLM are trademarks of their respective owners.
+Uses the unofficial [`notebooklm-py`](https://github.com/teng-lin/notebooklm-py) library because Google offers no public NotebookLM API; changes on Google's side may break uploads temporarily. Not affiliated with or endorsed by Google or the Zotero project — Zotero and NotebookLM names and logos are trademarks of their respective owners and are used here only to identify the services this plugin connects.
 
 MIT © 2026 Soohwan Lee
