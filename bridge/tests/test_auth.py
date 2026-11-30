@@ -144,3 +144,20 @@ def test_run_interactive_login_success_and_logout(tmp_path: Path, monkeypatch):
     assert out["removed"] is True
     assert not storage.exists()
     assert events[-1][0] == "logout_succeeded"
+
+
+async def test_is_playwright_chromium_installed_offloads_when_loop_running(monkeypatch):
+    import threading
+    from zotero_notebooklm_bridge import auth as auth_mod
+
+    caller_thread = threading.current_thread()
+    probe_threads: list[threading.Thread] = []
+
+    def fake_probe() -> bool:
+        probe_threads.append(threading.current_thread())
+        return True
+
+    monkeypatch.setattr(auth_mod, "_probe_playwright_chromium_sync", fake_probe)
+    assert auth_mod.is_playwright_chromium_installed() is True
+    assert len(probe_threads) == 1
+    assert probe_threads[0] is not caller_thread

@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import asyncio
+import concurrent.futures
 import json
 import os
 import platform
@@ -35,14 +37,27 @@ def has_valid_storage_file(storage_path: Path) -> bool:
     return isinstance(data, dict) and bool(data.get("cookies"))
 
 
+def _probe_playwright_chromium_sync() -> bool:
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as pw:
+        exe = pw.chromium.executable_path
+        return bool(exe and os.path.exists(exe))
+
+
 def is_playwright_chromium_installed() -> bool:
     """Return True if Playwright's Chromium binary is installed on disk."""
     try:
-        from playwright.sync_api import sync_playwright
+        try:
+            asyncio.get_running_loop()
+            in_loop = True
+        except RuntimeError:
+            in_loop = False
 
-        with sync_playwright() as pw:
-            exe = pw.chromium.executable_path
-            return bool(exe and os.path.exists(exe))
+        if in_loop:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
+                return pool.submit(_probe_playwright_chromium_sync).result(timeout=15)
+        return _probe_playwright_chromium_sync()
     except Exception:
         return False
 
