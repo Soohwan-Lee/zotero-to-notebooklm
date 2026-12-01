@@ -1,6 +1,6 @@
 {
   "name": "zotero-to-notebooklm",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "One-click Zotero 7-10 plugin to upload paper PDFs to Google NotebookLM, generate Audio Overviews (Korean by default, configurable), and apply blue status tags.",
   "license": "MIT",

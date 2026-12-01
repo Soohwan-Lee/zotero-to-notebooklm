@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Zotero to NotebookLM",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "One-click upload of Zotero PDFs to Google NotebookLM with Audio Overview generation (any language) and blue tag indicators.",
   "author": "Soohwan Lee",
   "homepage_url": "https://github.com/Soohwan-Lee/zotero-to-notebooklm",
