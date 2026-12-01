@@ -129,7 +129,7 @@ npm run typecheck
 npm run build       # → dist/zotero-to-notebooklm.xpi
 ```
 
-`v*` 태그를 push하면 CI가 빌드한 `.xpi` 를 GitHub Release에 자동으로 첨부합니다. 통신 프로토콜은 [docs/PLAN.md](docs/PLAN.md) 참고.
+`plugin/manifest.json` 과 `updates.json` 의 버전을 올린 뒤 `v*` 태그를 push하면 CI가 빌드한 `.xpi` 를 GitHub Release에 자동으로 첨부합니다. 통신 프로토콜은 [docs/PLAN.md](docs/PLAN.md) 참고.
 
 ---
 

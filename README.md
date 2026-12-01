@@ -136,7 +136,7 @@ flowchart LR
   Z --> T["Blue tag + notebook link"]
 ```
 
-Releases: push a `v*` tag and CI attaches the built `.xpi` to a GitHub Release. Protocol details: [docs/PLAN.md](docs/PLAN.md).
+Releases: bump the version in `plugin/manifest.json` and `updates.json`, then push a `v*` tag — CI attaches the built `.xpi` to a GitHub Release. Protocol details: [docs/PLAN.md](docs/PLAN.md).
 
 ---
 
