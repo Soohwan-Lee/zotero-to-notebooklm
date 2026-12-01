@@ -28,7 +28,7 @@ export const DEFAULT_PREFS: PluginPrefs = {
   podcastLength: "long",
   podcastFormat: "deep-dive",
   podcastInstructions:
-    "이 논문의 핵심 문제의식, 연구 방법론, 주요 실험 결과, 한계점과 시사점을 청취자가 깊이 이해할 수 있도록 한국어로 자세히 토론해 주세요.",
+    "Discuss this paper in depth: its core research question, methodology, key findings, limitations, and implications.",
   waitAndAttachAudio: false,
   tagName: "NotebookLM",
   tagColor: "#2EA8E5",

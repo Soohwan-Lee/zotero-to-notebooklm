@@ -1,5 +1,5 @@
 zotero-notebooklm-menu-root = NotebookLM
-zotero-notebooklm-menu-upload-podcast = 업로드 + 한국어 팟캐스트 생성
+zotero-notebooklm-menu-upload-podcast = 업로드 + 팟캐스트 생성
 zotero-notebooklm-menu-upload-only = NotebookLM에 업로드
 zotero-notebooklm-menu-open-notebook = 연결된 노트북 브라우저에서 열기
 zotero-notebooklm-menu-settings = NotebookLM 설정…

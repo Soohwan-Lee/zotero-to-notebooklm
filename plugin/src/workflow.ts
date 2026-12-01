@@ -258,7 +258,7 @@ export async function runUploadWorkflow(
 
   pw.changeHeadline(
     options.withPodcast
-      ? "NotebookLM: Upload & Korean Podcast"
+      ? "NotebookLM: Upload & Podcast"
       : "NotebookLM: Upload PDF",
   );
   pw.show();

@@ -25,7 +25,7 @@
 | **One-click upload** | Right-click → **Upload to NotebookLM**. A notebook named `Title (Author, Year)` is created and the PDF is uploaded. |
 | **Blue "uploaded" tag** | The paper gets a `NotebookLM` tag colored Zotero blue (`#2EA8E5`), so a blue dot shows next to every paper you've sent. |
 | **Notebook link** | A clickable `NotebookLM: …` link is attached under the paper so you can jump back to the notebook. |
-| **Optional podcast** | **NotebookLM ▸ Upload + Generate Korean Podcast** also starts an Audio Overview (language, length and style are configurable). |
+| **Optional podcast** | **NotebookLM ▸ Upload + Generate Podcast** also starts an Audio Overview (language, length and style are configurable). |
 | **Batch** | Select several papers at once — each is uploaded in turn with live progress. |
 
 ---
@@ -66,7 +66,7 @@ It installs `zotero-notebooklm-bridge` to `~/.local/bin` and the browser used fo
 Right-click paper(s)
 ├── Upload to NotebookLM                  ← one click
 └── NotebookLM ▸
-    ├── Upload + Generate Korean Podcast
+    ├── Upload + Generate Podcast
     ├── Open Linked Notebook in Browser
     └── NotebookLM Settings…
 ```
@@ -86,7 +86,7 @@ Everything is under **Zotero Settings → NotebookLM**. The defaults work out of
 | Upload target | New notebook per paper | Or collect everything in one existing notebook |
 | Attach notebook link | On | Adds the `NotebookLM: …` link under the paper |
 | Tag name / color | `NotebookLM` / blue `#2EA8E5` | Color can be turned off |
-| Podcast language / length / style | Korean / Long / Deep Dive | Used only by the podcast menu item |
+| Podcast language / length / style | Korean / Long / Deep Dive | Change the language here (English, Japanese, …). Used only by the podcast menu item |
 | Wait & attach audio | Off | Waits for the podcast and saves the audio file into Zotero |
 | Bridge path | auto-detect | Set only if the helper is somewhere unusual |
 
